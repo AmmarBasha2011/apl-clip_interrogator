@@ -1,0 +1,20 @@
+{
+  "name": "clip_interrogator",
+  "package": "clip-interrogator",
+  "version": "1.0.0",
+  "title": "مكتبة clip_interrogator للغة APL",
+  "description": "مكتبة clip_interrogator للغة APL. كلمات عربية للغة APL تلف حزمة clip_interrogator.",
+  "entry": "clip_interrogator_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "clip-interrogator"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "clip_interrogator"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-clip_interrogator"
+}
